@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.3.5](https://github.com/TomBorglum/expense-tracker/compare/v2.3.4...v2.3.5) (2026-12-01)
+
+
+### Dependencies
+
+* bump postgres from 18-alpine to 19-alpine in /database ([#220](https://github.com/TomBorglum/expense-tracker/issues/220)) ([337974a](https://github.com/TomBorglum/expense-tracker/commit/337974a38ef5a2dc3c4884465f5b2fdfb2220591))
+* bump the frontend group across 1 directory with 10 updates ([#217](https://github.com/TomBorglum/expense-tracker/issues/217)) ([267b3e2](https://github.com/TomBorglum/expense-tracker/commit/267b3e2cb5722a2074f6634cb41685f1aed0e261))
+* bump the frontend group in /frontend with 9 updates ([#221](https://github.com/TomBorglum/expense-tracker/issues/221)) ([b1f0af0](https://github.com/TomBorglum/expense-tracker/commit/b1f0af0881c1b83f4602495a256d44ede8d21287))
+* update pixi dependencies ([#216](https://github.com/TomBorglum/expense-tracker/issues/216)) ([1ccdb1f](https://github.com/TomBorglum/expense-tracker/commit/1ccdb1f25ea2b7f47e67f50f1322f39ea21db292))
+
 ## [2.3.4](https://github.com/TomBorglum/expense-tracker/compare/v2.3.3...v2.3.4) (2026-11-12)
 
 
