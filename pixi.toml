@@ -14,11 +14,11 @@ platforms = ["linux-64"]
 python = "==3.15.2"
 # fastapi-core, not fastapi: on conda-forge `fastapi` is the `fastapi[standard]` bundle
 # and drags uvicorn-standard, jinja2, python-multipart, email_validator and fastapi-cli in.
-fastapi-core = "==0.165.0"
+fastapi-core = "==0.165.2"
 uvicorn = "==0.55.0"
 # The ORM and the driver. asyncpg speaks the PostgreSQL wire protocol directly, so this
 # pair pulls in no libpq, no client binaries and no server.
-sqlalchemy = "==2.1.9"
+sqlalchemy = "==2.1.10"
 asyncpg = "==0.32.0"
 # What sqlalchemy.ext.asyncio runs its sync-to-async bridge on. SQLAlchemy declares it
 # under the `asyncio` extra and 2.1 no longer resolves it on its own, and conda has no
@@ -36,7 +36,7 @@ pydantic-core = "==2.50.5"
 pyyaml = "==6.0.3"
 # What config.py validates the database settings with. Only the BaseSettings half is used;
 # loading backend/.env is direnv's job (`dotenv_if_exists` in .envrc), never the app's.
-pydantic-settings = "==2.16.3"
+pydantic-settings = "==2.16.4"
 
 # The app in two flavours: editable for development, a hatchling-built wheel for the
 # image. See backend/CLAUDE.md.
@@ -54,7 +54,7 @@ pytest-cov = "==7.1.0"
 # What starlette's TestClient runs on. httpx2 rather than httpx: starlette imports
 # `httpx2 as httpx` under TYPE_CHECKING, so plain httpx types the client as Unknown and
 # basedpyright fails the gate.
-httpx2 = "==2.16.2"
+httpx2 = "==2.18.1"
 basedpyright = "==1.40.2"
 ruff = "==0.17.6"
 # The backend's task runner, reading [tool.poe.tasks] from backend/pyproject.toml.
@@ -70,10 +70,10 @@ postgresql = "==19.0"
 # includes this feature too, which is what keeps `pixi run frontend-build` working from a
 # blessed shell and gives Zed the language servers it is pinned to.
 [feature.frontend.dependencies]
-nodejs = "==26.13.1"
+nodejs = "==26.14.0"
 # Pinned here rather than by a "packageManager" field in package.json: pnpm's pmOnFail
 # defaults to "download", so that field would fetch its own version and bypass this pin.
-pnpm = "==12.25.1"
+pnpm = "==12.27.0"
 
 # No [activation.env], deliberately: the connection settings are declared once, in
 # backend/.env. See backend/CLAUDE.md.
