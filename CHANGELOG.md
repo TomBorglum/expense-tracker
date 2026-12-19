@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.3.5](https://github.com/TomBorglum/expense-tracker/compare/v2.3.4...v2.3.5) (2026-12-19)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 in /frontend ([#224](https://github.com/TomBorglum/expense-tracker/issues/224)) ([238bfb3](https://github.com/TomBorglum/expense-tracker/commit/238bfb3b61f271afebe87401d036592b640e8d56))
+* bump postgres from 18-alpine to 19-alpine in /database ([#220](https://github.com/TomBorglum/expense-tracker/issues/220)) ([337974a](https://github.com/TomBorglum/expense-tracker/commit/337974a38ef5a2dc3c4884465f5b2fdfb2220591))
+* bump the frontend group across 1 directory with 10 updates ([#217](https://github.com/TomBorglum/expense-tracker/issues/217)) ([267b3e2](https://github.com/TomBorglum/expense-tracker/commit/267b3e2cb5722a2074f6634cb41685f1aed0e261))
+* bump the frontend group across 1 directory with 15 updates ([#230](https://github.com/TomBorglum/expense-tracker/issues/230)) ([750050e](https://github.com/TomBorglum/expense-tracker/commit/750050ec517cc3d960b97a25c111dce8b4d5d969))
+* bump the frontend group in /frontend with 10 updates ([#222](https://github.com/TomBorglum/expense-tracker/issues/222)) ([e6901a5](https://github.com/TomBorglum/expense-tracker/commit/e6901a501bfb26855e869a9206499051b487c97a))
+* bump the frontend group in /frontend with 9 updates ([#221](https://github.com/TomBorglum/expense-tracker/issues/221)) ([b1f0af0](https://github.com/TomBorglum/expense-tracker/commit/b1f0af0881c1b83f4602495a256d44ede8d21287))
+* update pixi dependencies ([#216](https://github.com/TomBorglum/expense-tracker/issues/216)) ([1ccdb1f](https://github.com/TomBorglum/expense-tracker/commit/1ccdb1f25ea2b7f47e67f50f1322f39ea21db292))
+* update pixi dependencies ([#223](https://github.com/TomBorglum/expense-tracker/issues/223)) ([af06bf2](https://github.com/TomBorglum/expense-tracker/commit/af06bf2bdd6ba3a49d42059db114dd8055255a4f))
+* update pixi dependencies ([#228](https://github.com/TomBorglum/expense-tracker/issues/228)) ([c302cf0](https://github.com/TomBorglum/expense-tracker/commit/c302cf0f1276474e4502a8efe59dd4ed6af38389))
+
 ## [2.3.4](https://github.com/TomBorglum/expense-tracker/compare/v2.3.3...v2.3.4) (2026-11-12)
 
 
